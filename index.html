@@ -243,6 +243,7 @@
     .contact-box h2 { font-size: clamp(32px, 4vw, 47px); }
     .contact-box p { color: var(--muted-text); font-size: 13px; }
     .contact-box .button { white-space: nowrap; }
+    .contact-actions { display: flex; flex-direction: column; align-items: stretch; gap: 10px; }
     .footer { display: flex; justify-content: space-between; align-items: center; padding: 20px 0 25px; border-top: 1px solid var(--line); color: var(--muted-text); font: 9px var(--mono-font); }
     .footer-links { display: flex; gap: 18px; }
     .footer a { text-decoration: none; }
@@ -409,7 +410,7 @@
         <div class="actions">
           <a class="text-link" href="#about">A little about me ↓</a>
 		  <a class="button" href="#games">▶ &nbsp; See what I’m making</a>
-        </div>
+          </div>
       </div>
 
       <!-- TRAILER PLAYER: add MP4 files in assets, then fill in each data-video path. -->
@@ -550,7 +551,12 @@
     <section id="hello" class="wrap contact">
       <div class="contact-box">
         <div><div class="kicker">Say hello</div><h2>Have a question<br>or an idea?</h2><p>I’d love to hear from you.</p></div>
+        <div class="contact-actions">
         <a class="button" href="mailto:erenayaz2510@gmail.com">✉ &nbsp; erenayaz2510@gmail.com</a>
+        <a class="button" href="https://www.linkedin.com/in/eren-ayaz-9ba6a8317/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="button" href="https://github.com/Eren-game" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="button" href="Eren-Ayaz-Resume.pdf" download>Download résumé ↓</a>
+      </div>
       </div>
     </section>
   </main>
@@ -902,3 +908,4 @@
   </script>
 </body>
 </html>
+
