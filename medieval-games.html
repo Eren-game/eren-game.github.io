@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120908">
+  <meta name="description" content="A physics-based co-op party game that pairs cute, cozy visuals with a dark and brutal world.">
+  <title>The Medieval Games — Eren Ayaz</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div id="space-backdrop" aria-hidden="true"></div>
+  <canvas id="star-motion" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Eren Ayaz, home">
+        <img class="brand-mark" src="assets/redscale-mark.svg" alt="">
+        <span class="brand-text"><strong>Eren Ayaz</strong><span>RedScale Games</span></span>
+      </a>
+      <nav class="nav" aria-label="Main sections">
+        <a href="index.html#games" aria-current="location">Games</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="case-hero">
+      <div class="case-hero-art" aria-hidden="true"><img src="assets/medieval-hero.webp" alt="" fetchpriority="high"></div>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#games">Games</a><span>/</span><span>The Medieval Games</span></nav>
+        <div><span class="badge"><span class="dot"></span>In development</span></div>
+        <h1>The Medieval Games</h1>
+        <p class="tagline">A physics-based co-op party game that pairs cute, cozy visuals with a dark and brutal world.</p>
+        <div class="actions">
+          <a class="btn" href="#role">What I did ↓</a>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding: 10px 0 0;">
+      <div class="facts-row reveal"><div><b>Genre</b><span>Party · Co-op</span></div><div><b>Platform</b><span>PC</span></div><div><b>Engine</b><span>Unreal Engine 5</span></div><div><b>Team</b><span>3 developers</span></div><div><b>Status</b><span>In development</span></div></div>
+    </section>
+
+    <section class="wrap" id="role">
+      <div class="case-grid">
+        <div>
+          <div class="case-block reveal">
+            <div class="label">My role</div>
+            <h2>Project Manager, Lead Programmer &amp; 3D Artist</h2>
+            <p>I&#x27;m the project manager of The Medieval Games, as well as its lead programmer and 3D artist.</p><p>I built the systems that make the game feel physical: movement, ragdolls and gore, all networked for online play. I also set up the base interactions the minigames are built on, and made the Run for Your Lives minigame.</p><p>On the art side, I modeled the player characters and the orc in Blender, and animated the orc.</p>
+          </div>
+          <div class="case-block reveal">
+            <div class="label">What I built</div>
+            <h2>My contributions</h2>
+            <!-- One <li> per thing you built: a bold title, then one or two sentences. Add or remove items freely. -->
+            <ol class="built">
+              <li><div><strong>Physics-based characters</strong><span>Physics-driven movement, ragdolls and a gore system for every character, all networked so they work in online multiplayer.</span></div></li>
+              <li><div><strong>Minigame interactions</strong><span>The base interactions that the minigames are built on.</span></div></li>
+              <li><div><strong>Run for Your Lives</strong><span>A minigame where players try to stay alive while a giant orc tries to kill them.</span></div></li>
+              <li><div><strong>Characters and the orc</strong><span>Modeled the player characters and the orc in Blender, and animated the orc.</span></div></li>
+            </ol>
+          </div>
+        </div>
+        <aside class="side-card reveal">
+          <h3>Built with</h3>
+          <div class="tools-list"><span class="tool">Unreal Engine 5</span><span class="tool">C++</span><span class="tool">Blueprints</span><span class="tool">Blender</span></div>
+          <h3>Team</h3>
+          <ul><li class="me">Eren Ayaz</li><li>Michael Bulger</li><li>Michael Persaud</li></ul>
+          <a class="btn" href="mailto:erenayaz2510@gmail.com?subject=The Medieval Games">Ask me about it ↗</a>
+          
+        </aside>
+      </div>
+    </section>
+
+
+    <section class="wrap" style="padding-top: 0;">
+      <div class="section-head reveal"><div><div class="label">Work in progress</div><h2>Behind the scenes</h2></div>
+        <p class="section-note">Straight from my Blender files.</p></div>
+      <div class="bts-grid">
+          <figure class="bts-fig reveal">
+            <button type="button" data-full="assets/medieval-bts-orc.webp" aria-label="View larger: Animating the orc&#x27;s club attack in Blender, with its rig and keyframes"><img src="assets/medieval-bts-orc.webp" alt="Animating the orc&#x27;s club attack in Blender, with its rig and keyframes" loading="lazy" decoding="async"></button>
+            <figcaption>Animating the orc&#x27;s club attack in Blender, with its rig and keyframes</figcaption>
+          </figure>
+          <figure class="bts-fig reveal">
+            <button type="button" data-full="assets/medieval-bts-bodies.webp" aria-label="View larger: The low-poly base characters, with separate stump and limb pieces for the gore system"><img src="assets/medieval-bts-bodies.webp" alt="The low-poly base characters, with separate stump and limb pieces for the gore system" loading="lazy" decoding="async"></button>
+            <figcaption>The low-poly base characters, with separate stump and limb pieces for the gore system</figcaption>
+          </figure>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="label">Inside the game</div><h2>Highlights</h2></div></div>
+        <div class="highlights">
+        <article class="highlight reveal">
+          <div class="highlight-img"><img src="assets/medieval-1.webp" alt="Two characters in red and green standing over a knocked-down blue player" loading="lazy" decoding="async"></div>
+          <div>
+            <div class="label">Physics</div>
+            <h3>Everything is a ragdoll</h3>
+            <p>Players are physics-driven, so every hit, fall and shove plays out differently, and getting knocked flat is half the fun.</p>
+          </div>
+        </article>
+        <article class="highlight reveal">
+          <div class="highlight-img"><img src="assets/medieval-2.webp" alt="A giant green orc swinging a club at small players in an arena" loading="lazy" decoding="async"></div>
+          <div>
+            <div class="label">Characters</div>
+            <h3>Make your character yours</h3>
+            <p>Players will be able to customize their character with different skin colours, hairstyles, outfits and accessories.</p>
+          </div>
+        </article>
+        <article class="highlight reveal">
+          <div class="highlight-img"><img src="assets/medieval-3.webp" alt="Players on a tilting white platform with red blocks falling around them" loading="lazy" decoding="async"></div>
+          <div>
+            <div class="label">Arenas</div>
+            <h3>Hazards that fight back</h3>
+            <p>Tilting platforms and falling blocks that knock you out keep every round unpredictable.</p>
+          </div>
+        </article>
+        <article class="highlight reveal">
+          <div class="highlight-img"><img src="assets/medieval-4.webp" alt="First-person view from horseback in a fenced riding arena" loading="lazy" decoding="async"></div>
+          <div>
+            <div class="label">Mounts</div>
+            <h3>Ride into battle</h3>
+            <p>Some minigames put you in the saddle. You&#x27;ll be able to ride different fantasy creatures, such as dragons, in some minigames.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-head reveal"><div><div class="label">Screenshots</div><h2>Gallery</h2></div></div>
+      <div class="gallery-grid cols-3 reveal">
+          <button type="button" data-full="assets/medieval-1.webp" aria-label="View larger: Characters on a tiled test floor"><img src="assets/medieval-1.webp" alt="Characters on a tiled test floor" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="assets/medieval-2.webp" aria-label="View larger: The giant orc in an arena"><img src="assets/medieval-2.webp" alt="The giant orc in an arena" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="assets/medieval-3.webp" aria-label="View larger: A tilting platform arena"><img src="assets/medieval-3.webp" alt="A tilting platform arena" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="assets/medieval-4.webp" aria-label="View larger: Riding a horse in an arena"><img src="assets/medieval-4.webp" alt="Riding a horse in an arena" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="assets/medieval-bts-orc.webp" aria-label="View larger: Animating the orc in Blender"><img src="assets/medieval-bts-orc.webp" alt="Animating the orc in Blender" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="assets/medieval-bts-bodies.webp" aria-label="View larger: Base character models in Blender"><img src="assets/medieval-bts-bodies.webp" alt="Base character models in Blender" loading="lazy" decoding="async"></button>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding-top: 0;">
+      <a class="next-game reveal" href="perfect-shot.html">
+        <div><div class="label">Next game</div><strong>Perfect Shot</strong></div>
+        <span class="arrow-big" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> Eren Ayaz · RedScale Games</span>
+    <a href="index.html">← Back to home</a>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Screenshot">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <img id="lightbox-img" alt="">
+  </dialog>
+
+  <script src="assets/embers.js"></script>
+  <script>
+    document.querySelector('#year').textContent = new Date().getFullYear();
+
+    // Click a gallery picture to see it large.
+    const lightbox = document.querySelector('#lightbox');
+    const lightboxImg = document.querySelector('#lightbox-img');
+    document.querySelectorAll('[data-full]').forEach((button) => {
+      button.addEventListener('click', () => {
+        lightboxImg.src = button.dataset.full;
+        lightboxImg.alt = button.querySelector('img').alt;
+        lightbox.showModal();
+      });
+    });
+    lightbox.querySelector('.close').addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', (event) => { if (event.target === lightbox || event.target === lightboxImg) lightbox.close(); });
+
+    // Fade sections in as they enter the screen.
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
+  </script>
+</body>
+</html>

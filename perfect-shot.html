@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120908">
+  <meta name="description" content="Perfect Shot combines the precision of pool with the challenge of golf. Line up each shot, account for the surface, avoid obstacles, and sink the ball.">
+  <title>Perfect Shot — Eren Ayaz</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div id="space-backdrop" aria-hidden="true"></div>
+  <canvas id="star-motion" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Eren Ayaz, home">
+        <img class="brand-mark" src="assets/redscale-mark.svg" alt="">
+        <span class="brand-text"><strong>Eren Ayaz</strong><span>RedScale Games</span></span>
+      </a>
+      <nav class="nav" aria-label="Main sections">
+        <a href="index.html#games" aria-current="location">Games</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="case-hero">
+      <div class="case-hero-art" aria-hidden="true"><img src="assets/perfect-shot-hero.webp" alt="" fetchpriority="high"></div>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#games">Games</a><span>/</span><span>Perfect Shot</span></nav>
+        <div><span class="badge"><span class="dot"></span>Alpha · v0.1</span></div>
+        <h1>Perfect Shot</h1>
+        <p class="tagline">Perfect Shot combines the precision of pool with the challenge of golf. Line up each shot, account for the surface, avoid obstacles, and sink the ball.</p>
+        <div class="actions">
+          <a class="btn" href="#role">What I did ↓</a>
+          <a class="btn ghost" href="https://github.com/Reglub/Perfect_Shot_V1" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding: 10px 0 0;">
+      <div class="facts-row reveal"><div><b>Genre</b><span>Casual</span></div><div><b>Platform</b><span>PC</span></div><div><b>Built with</b><span>C++ · Raylib</span></div><div><b>Team</b><span>3 developers</span></div><div><b>Status</b><span>Alpha · v0.1</span></div></div>
+    </section>
+
+    <section class="wrap" id="role">
+      <div class="case-grid">
+        <div>
+          <div class="case-block reveal">
+            <div class="label">My role</div>
+            <h2>Programmer &amp; UI Designer</h2>
+            <p>My main work was Perfect Shot&#x27;s interface: I designed and built the in-game HUD and the main menu, both with raygui. I also programmed the black hole, the moving and rotating objects and their physics, and the level topography.</p>
+          </div>
+          <div class="case-block reveal">
+            <div class="label">What I built</div>
+            <h2>My contributions</h2>
+            <!-- One <li> per thing you built: a bold title, then one or two sentences. Add or remove items freely. -->
+            <ol class="built">
+              <li><div><strong>In-game HUD</strong><span>Built with raygui: the stroke counter, level and best score, the Aim › Strike › Power shot steps, the control hints, and the power and angle readout.</span></div></li>
+              <li><div><strong>Main menu</strong><span>Built with raygui: difficulty tabs, a paged level list with best scores, the player count picker, settings with a light and dark mode, and the changelog.</span></div></li>
+              <li><div><strong>Black hole</strong><span>Programmed the black hole and the physics of how it pulls the ball in.</span></div></li>
+              <li><div><strong>Moving and rotating objects</strong><span>Programmed obstacles that move and rotate, along with their physics.</span></div></li>
+              <li><div><strong>Topography</strong><span>Programmed the level topography: the raised bumps and slopes that bend the ball&#x27;s path.</span></div></li>
+            </ol>
+          </div>
+        </div>
+        <aside class="side-card reveal">
+          <h3>Built with</h3>
+          <div class="tools-list"><span class="tool">C++</span><span class="tool">Raylib</span><span class="tool">raygui</span><span class="tool">Visual Studio</span><span class="tool">vcpkg</span></div>
+          <h3>Team</h3>
+          <ul><li class="me">Eren Ayaz</li><li>Michael Bulger</li><li>Michael Persaud</li></ul>
+          <a class="btn" href="mailto:erenayaz2510@gmail.com?subject=Perfect Shot">Ask me about it ↗</a>
+          <a class="btn ghost" href="https://github.com/Reglub/Perfect_Shot_V1" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </aside>
+      </div>
+    </section>
+
+
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="label">Inside the game</div><h2>Highlights</h2></div></div>
+        <div class="highlights">
+        <article class="highlight reveal">
+          <div class="highlight-img"><img src="assets/perfect-shot-4.webp" alt="A ball lined up with a dashed aim line, cue behind it, hole on the right" loading="lazy" decoding="async"></div>
+          <div>
+            <div class="label">Controls</div>
+            <h3>Aim, strike, power</h3>
+            <p>Every shot is three steps: set the angle, pick where the cue hits the ball for spin, then choose the power.</p>
+          </div>
+        </article>
+        <article class="highlight reveal">
+          <div class="highlight-img"><img src="assets/perfect-shot-2.webp" alt="A busy level with walls, sand, ice, black holes and four players&#x27; balls" loading="lazy" decoding="async"></div>
+          <div>
+            <div class="label">Levels</div>
+            <h3>Surfaces and hazards</h3>
+            <p>Sand slows the ball, ice sends it sliding, walls get in the way, and black holes pull it off course.</p>
+          </div>
+        </article>
+        <article class="highlight reveal">
+          <div class="highlight-img"><img src="assets/perfect-shot-3.webp" alt="A level with raised bumps and curves, ending in a hole-in-one" loading="lazy" decoding="async"></div>
+          <div>
+            <div class="label">Physics</div>
+            <h3>Slopes and curves</h3>
+            <p>Raised bumps and ramps bend the ball&#x27;s path, so the straight line is rarely the right one.</p>
+          </div>
+        </article>
+        <article class="highlight reveal">
+          <div class="highlight-img"><img src="assets/perfect-shot-1.webp" alt="The main menu with difficulty tabs, level list and player count" loading="lazy" decoding="async"></div>
+          <div>
+            <div class="label">Modes</div>
+            <h3>Four difficulties, up to four players</h3>
+            <p>Levels come in Normal, Hard, Expert and Master, and each difficulty changes the shape of the ball you&#x27;re hitting. Your best score is saved for every level, and up to four people can play locally. An endless mode and a level designer are on the way.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-head reveal"><div><div class="label">Screenshots</div><h2>Gallery</h2></div></div>
+      <div class="gallery-grid reveal">
+          <button type="button" data-full="assets/perfect-shot-1.webp" aria-label="View larger: Main menu"><img src="assets/perfect-shot-1.webp" alt="Main menu" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="assets/perfect-shot-2.webp" aria-label="View larger: Level 18 with hazards"><img src="assets/perfect-shot-2.webp" alt="Level 18 with hazards" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="assets/perfect-shot-3.webp" aria-label="View larger: A hole in one on level 6"><img src="assets/perfect-shot-3.webp" alt="A hole in one on level 6" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="assets/perfect-shot-4.webp" aria-label="View larger: Lining up a shot on level 1"><img src="assets/perfect-shot-4.webp" alt="Lining up a shot on level 1" loading="lazy" decoding="async"></button>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding-top: 0;">
+      <a class="next-game reveal" href="guise.html">
+        <div><div class="label">Next game</div><strong>Guise</strong></div>
+        <span class="arrow-big" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> Eren Ayaz · RedScale Games</span>
+    <a href="index.html">← Back to home</a>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Screenshot">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <img id="lightbox-img" alt="">
+  </dialog>
+
+  <script src="assets/embers.js"></script>
+  <script>
+    document.querySelector('#year').textContent = new Date().getFullYear();
+
+    // Click a gallery picture to see it large.
+    const lightbox = document.querySelector('#lightbox');
+    const lightboxImg = document.querySelector('#lightbox-img');
+    document.querySelectorAll('[data-full]').forEach((button) => {
+      button.addEventListener('click', () => {
+        lightboxImg.src = button.dataset.full;
+        lightboxImg.alt = button.querySelector('img').alt;
+        lightbox.showModal();
+      });
+    });
+    lightbox.querySelector('.close').addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', (event) => { if (event.target === lightbox || event.target === lightboxImg) lightbox.close(); });
+
+    // Fade sections in as they enter the screen.
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
+  </script>
+</body>
+</html>

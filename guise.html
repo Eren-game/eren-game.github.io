@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120908">
+  <meta name="description" content="A ninja with two masks: one turns you invisible in the shadows, the other lets you teleport. Sneak into the castle, avoid the guards and claim your prize.">
+  <title>Guise — Eren Ayaz</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div id="space-backdrop" aria-hidden="true"></div>
+  <canvas id="star-motion" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Eren Ayaz, home">
+        <img class="brand-mark" src="assets/redscale-mark.svg" alt="">
+        <span class="brand-text"><strong>Eren Ayaz</strong><span>RedScale Games</span></span>
+      </a>
+      <nav class="nav" aria-label="Main sections">
+        <a href="index.html#games" aria-current="location">Games</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="case-hero is-logo">
+      <div class="case-hero-art" aria-hidden="true"><img src="assets/guise-logo.webp" alt="" fetchpriority="high"></div>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#games">Games</a><span>/</span><span>Guise</span></nav>
+        <div><span class="badge"><span class="dot"></span>Global Game Jam 2026</span></div>
+        <h1>Guise</h1>
+        <p class="tagline">A ninja with two masks: one turns you invisible in the shadows, the other lets you teleport. Sneak into the castle, avoid the guards and claim your prize.</p>
+        <div class="actions">
+          <a class="btn" href="#role">What I did ↓</a>
+          <a class="btn ghost" href="https://erenayaz.itch.io/guise" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a><a class="btn ghost" href="https://github.com/Eren-game/Mean_Mask" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding: 10px 0 0;">
+      <div class="facts-row reveal"><div><b>Genre</b><span>Stealth · Adventure</span></div><div><b>Platform</b><span>PC</span></div><div><b>Engine</b><span>Unreal Engine 5</span></div><div><b>Team</b><span>7 developers</span></div><div><b>Event</b><span>Global Game Jam 2026</span></div></div>
+    </section>
+
+    <section class="wrap" id="role">
+      <div class="case-grid">
+        <div>
+          <div class="case-block reveal">
+            <div class="label">My role</div>
+            <h2>Project Manager &amp; Programmer</h2>
+            <p>Made by a team of seven in a weekend at Global Game Jam 2026, where the theme was masks.</p>
+          </div>
+          <div class="case-block reveal">
+            <div class="label">What I built</div>
+            <h2>My contributions</h2>
+            <!-- One <li> per thing you built: a bold title, then one or two sentences. Add or remove items freely. -->
+            <ol class="built">
+              <li><div><strong>Project management</strong><span>Managed the project and merged everyone&#x27;s branches into one build.</span></div></li>
+              <li><div><strong>Teleport mechanic</strong><span>A teleport with a cooldown and an indicator that shows where you&#x27;ll land, adapting to the ground, ledges and mid-air.</span></div></li>
+              <li><div><strong>Supporting the team</strong><span>Helped teammates with their code across the project.</span></div></li>
+            </ol>
+          </div>
+        </div>
+        <aside class="side-card reveal">
+          <h3>Built with</h3>
+          <div class="tools-list"><span class="tool">Unreal Engine 5</span></div>
+          <h3>Team</h3>
+          <ul><li>Cooper Paine</li><li class="me">Eren Ayaz</li><li>Jaiden Jun</li><li>Michael Bulger</li><li>Michael Persaud</li><li>Stephen Marshall</li><li>Ulas Sahin</li></ul>
+          <a class="btn" href="mailto:erenayaz2510@gmail.com?subject=Guise">Ask me about it ↗</a>
+          <a class="btn ghost" href="https://erenayaz.itch.io/guise" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a><a class="btn ghost" href="https://github.com/Eren-game/Mean_Mask" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </aside>
+      </div>
+    </section>
+
+
+    
+    <section class="wrap" style="padding-top: 0;">
+      <a class="next-game reveal" href="medieval-games.html">
+        <div><div class="label">Next game</div><strong>The Medieval Games</strong></div>
+        <span class="arrow-big" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> Eren Ayaz · RedScale Games</span>
+    <a href="index.html">← Back to home</a>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Screenshot">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <img id="lightbox-img" alt="">
+  </dialog>
+
+  <script src="assets/embers.js"></script>
+  <script>
+    document.querySelector('#year').textContent = new Date().getFullYear();
+
+    // Click a gallery picture to see it large.
+    const lightbox = document.querySelector('#lightbox');
+    const lightboxImg = document.querySelector('#lightbox-img');
+    document.querySelectorAll('[data-full]').forEach((button) => {
+      button.addEventListener('click', () => {
+        lightboxImg.src = button.dataset.full;
+        lightboxImg.alt = button.querySelector('img').alt;
+        lightbox.showModal();
+      });
+    });
+    lightbox.querySelector('.close').addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', (event) => { if (event.target === lightbox || event.target === lightboxImg) lightbox.close(); });
+
+    // Fade sections in as they enter the screen.
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
+  </script>
+</body>
+</html>
